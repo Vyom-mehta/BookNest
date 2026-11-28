@@ -1,4 +1,4 @@
-"use client"
+"use client";
 import { Sparkles, ArrowRight, Play } from "lucide-react";
 
 export default function Header() {
@@ -43,7 +43,7 @@ export default function Header() {
           {/* CTA Buttons */}
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
             <button
-              className="group relative px-8 py-4 font-semibold rounded-2xl overflow-hidden transition-all duration-300 hover:scale-105 hover:shadow-2xl"
+              className="group relative px-8 py-4 font-semibold rounded-2xl overflow-hidden transition-all duration-300 hover:scale-105 hover:shadow-2xl cursor-pointer"
               style={{
                 backgroundColor: "#FFD93D",
                 color: "#4F200D",

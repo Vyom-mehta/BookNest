@@ -140,7 +140,7 @@ export default function BookGrid() {
               onClick={handleViewAllBooks}
               // disabled={isLoading} → disables the button while loading.
               disabled={isLoading}
-              className="group relative px-8 py-4 font-semibold rounded-2xl overflow-hidden transition-all duration-300 hover:scale-105 hover:shadow-2xl disabled:opacity-70 disabled:cursor-not-allowed"
+              className="group relative px-8 py-4 font-semibold rounded-2xl overflow-hidden transition-all duration-300 hover:scale-105 hover:shadow-2xl disabled:opacity-70 disabled:cursor-not-allowed cursor-pointer"
               style={{
                 backgroundColor: "#FFD93D",
                 color: "#4F200D",
@@ -158,7 +158,7 @@ export default function BookGrid() {
                 className="absolute inset-0 translate-x-[-100%] group-hover:translate-x-[100%] transition-transform duration-700"
                 style={{ backgroundColor: "#4F200D20" }}
               ></div>
-              <div className="relative flex items-center gap-3">
+              <div className="relative flex items-center gap-3 ">
                 {isLoading ? (
                   <>
                     {/* loading spiner */}
