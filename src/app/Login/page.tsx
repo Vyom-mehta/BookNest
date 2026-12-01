@@ -274,7 +274,7 @@ function LoginPage() {
             </div>
 
             <div className="flex items-center justify-between">
-              <div className="flex items-center">
+              {/* <div className="flex items-center">
                 <input
                   id="rememberMe"
                   name="rememberMe"
@@ -291,7 +291,7 @@ function LoginPage() {
                 >
                   Remember me
                 </label>
-              </div>
+              </div> */}
               <button
                 type="button"
                 className="text-sm font-medium transition-colors hover:opacity-80"
@@ -304,7 +304,7 @@ function LoginPage() {
             <button
               type="submit"
               disabled={isLoading}
-              className="group w-full font-semibold py-3 px-4 rounded-xl transition-all duration-300 transform hover:scale-105 disabled:opacity-50 disabled:cursor-not-allowed disabled:transform-none flex items-center justify-center space-x-2 shadow-lg"
+              className="group w-full font-semibold py-3 px-4 rounded-xl transition-all duration-300 transform hover:scale-105 disabled:opacity-50 disabled:cursor-not-allowed disabled:transform-none flex items-center justify-center space-x-2 shadow-lg cursor-pointer"
               style={{
                 backgroundColor: "#FFD93D",
                 color: "#4F200D",

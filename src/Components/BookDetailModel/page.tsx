@@ -204,7 +204,7 @@ export default function BookModal({ isOpen, onClose, book }: BookModalProps) {
           {/* Close button */}
           <button
             onClick={onClose}
-            className="absolute top-4 right-4 z-10 p-2 backdrop-blur-sm rounded-xl border transition-all hover:scale-110"
+            className="absolute top-4 right-4 z-10 p-2 backdrop-blur-sm rounded-xl border transition-all cursor-pointer hover:scale-110"
             style={{
               backgroundColor: "#F6F1E980",
               borderColor: "#FFD93D40",
@@ -330,7 +330,7 @@ export default function BookModal({ isOpen, onClose, book }: BookModalProps) {
                   className="text-3xl font-bold"
                   style={{ color: "#4F200D" }}
                 >
-                  {bookDetail.price}
+                  ₹{bookDetail.price}
                 </span>
               </div>
 
@@ -357,9 +357,9 @@ export default function BookModal({ isOpen, onClose, book }: BookModalProps) {
               </div>
 
               {/* Action buttons */}
-              <div className="flex gap-4 pt-4">
+              {/* <div className="flex gap-4 pt-4">
                 <button
-                  className="flex-1 px-6 py-4 font-semibold rounded-xl transition-all hover:scale-105 hover:shadow-lg"
+                  className="flex-1 px-6 py-4 font-semibold rounded-xl transition-all hover:scale-105 hover:shadow-lg cursor-pointer"
                   style={{
                     backgroundColor: "#FFD93D",
                     color: "#4F200D",
@@ -378,9 +378,9 @@ export default function BookModal({ isOpen, onClose, book }: BookModalProps) {
                     <BookOpen className="w-5 h-5" />
                     <span>Read Now</span>
                   </div>
-                </button>
+                </button> */}
 
-                <button
+              {/* <button
                   className="px-6 py-4 font-semibold rounded-xl border-2 transition-all hover:scale-105"
                   style={{
                     backgroundColor: "transparent",
@@ -395,8 +395,8 @@ export default function BookModal({ isOpen, onClose, book }: BookModalProps) {
                   }}
                 >
                   Preview
-                </button>
-              </div>
+                </button> */}
+              {/* </div> */}
 
               {/* Additional info */}
               <div

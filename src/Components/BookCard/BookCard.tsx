@@ -274,12 +274,12 @@ export default function BookCard({
           <div className="flex items-center justify-between pt-2">
             <div className="flex flex-col">
               <span className="text-2xl font-bold" style={{ color: "#4F200D" }}>
-                {price}
+                ₹{price}
               </span>
             </div>
 
             <button
-              className="group/btn relative px-6 py-3 font-medium rounded-xl overflow-hidden transition-all hover:scale-105 hover:shadow-lg"
+              className="group/btn relative px-6 py-3 font-medium rounded-xl overflow-hidden transition-all hover:scale-105 hover:shadow-lg cursor-pointer"
               style={{
                 backgroundColor: "#FFD93D",
                 color: "#4F200D",
@@ -301,7 +301,7 @@ export default function BookCard({
                 style={{ backgroundColor: "#4F200D20" }}
               ></div>
               <div className="relative flex items-center gap-2">
-                <span>Read Now</span>
+                <span>Read More</span>
               </div>
             </button>
           </div>

@@ -547,7 +547,7 @@ function SignupPage() {
                 !formData.agreeToTerms ||
                 formData.password !== formData.confirmPassword
               }
-              className="group w-full font-semibold py-4 px-4 rounded-xl transition-all duration-300 transform hover:scale-105 disabled:opacity-50 disabled:cursor-not-allowed disabled:transform-none flex items-center justify-center space-x-2 shadow-lg mt-6"
+              className="group w-full font-semibold py-4 px-4 rounded-xl transition-all duration-300 transform hover:scale-105 disabled:opacity-50 disabled:cursor-not-allowed disabled:transform-none flex items-center justify-center space-x-2 shadow-lg mt-6 cursor-pointer"
               style={{
                 backgroundColor: "#FFD93D",
                 color: "#4F200D",

@@ -183,7 +183,7 @@ export default function Navbar() {
               <button
                 className="relative p-2 transition-colors"
                 style={{ color: "#4F200D80" }}
-                onMouseEnter={(e) => (e.target.style.color = "#FFD93D")}
+                onMouseEnter={(e) => (e.target.style.color = "#4F200D")}
                 onMouseLeave={(e) => (e.target.style.color = "#4F200D80")}
                 onClick={() => {
                   router.push("favorites");
@@ -202,8 +202,8 @@ export default function Navbar() {
 
               {/* User Icon Button */}
               <button
-                // onClick={handleUserClick}
-                className="p-2 transition-colors"
+                onClick={handleUserClick}
+                className="p-2 transition-colors cursor-pointer"
                 style={{ color: "#4F200D80" }}
                 onMouseEnter={(e) => (e.target.style.color = "#4F200D")}
                 onMouseLeave={(e) => (e.target.style.color = "#4F200D80")}
@@ -287,9 +287,9 @@ export default function Navbar() {
 
                 <div className="flex flex-col gap-4">
                   <button
-                    className="flex items-center gap-2 transition-colors"
+                    className="flex items-center gap-2 transition-colors cursor-pointer"
                     style={{ color: "#4F200D80" }}
-                    onMouseEnter={(e) => (e.target.style.color = "#FFD93D")}
+                    onMouseEnter={(e) => (e.target.style.color = "#4F200D")}
                     onMouseLeave={(e) => (e.target.style.color = "#4F200D80")}
                     onClick={() => {
                       router.push("favorites");
@@ -300,11 +300,11 @@ export default function Navbar() {
                   </button>
 
                   <button
-                    className="flex items-center gap-2 transition-colors"
+                    className="flex items-center gap-2 transition-colors cursor-pointer"
                     style={{ color: "#4F200D80" }}
                     onMouseEnter={(e) => (e.target.style.color = "#4F200D")}
                     onMouseLeave={(e) => (e.target.style.color = "#4F200D80")}
-                    // onClick={handleUserClick}
+                    onClick={handleUserClick}
                   >
                     <User className="h-5 w-5" />
                     <span>Profile</span>

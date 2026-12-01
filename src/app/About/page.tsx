@@ -1,4 +1,4 @@
-"use client"
+"use client";
 import Navbar from "../../Components/Navbar/Navbar";
 import {
   Sparkles,
@@ -448,7 +448,7 @@ export default function About() {
                 on countless literary adventures together.
               </p>
               <button
-                className="group relative px-8 py-4 font-semibold rounded-2xl overflow-hidden transition-all duration-300 hover:scale-105 hover:shadow-2xl"
+                className="group relative px-8 py-4 font-semibold rounded-2xl overflow-hidden transition-all duration-300 cursor-pointer hover:scale-105 hover:shadow-2xl"
                 style={{
                   backgroundColor: "#FFD93D",
                   color: "#4F200D",
@@ -460,7 +460,7 @@ export default function About() {
                   style={{ backgroundColor: "#4F200D20" }}
                 ></div>
                 <div
-                  className="relative flex items-center gap-3"
+                  className="relative flex items-center gap-3 "
                   style={{ color: "#4F200D" }}
                   onClick={() => {
                     router.push("/Books");
