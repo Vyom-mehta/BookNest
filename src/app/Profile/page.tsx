@@ -15,6 +15,8 @@ import {
 } from "lucide-react";
 import Navbar from "@/Components/Navbar/Navbar";
 import toast from "react-hot-toast";
+import { LogOut } from "lucide-react";
+import { useRouter } from "next/navigation";
 
 interface User {
   _id: string;
@@ -38,6 +40,7 @@ const UserProfilePage: React.FC = () => {
   const [saving, setSaving] = useState(false);
   const [error, setError] = useState("");
   const [success, setSuccess] = useState("");
+  const router = useRouter();
 
   // Fetch the authenticated user's profile
   useEffect(() => {
@@ -174,6 +177,30 @@ const UserProfilePage: React.FC = () => {
     );
   }
 
+  const handleLogout = async () => {
+    const token = localStorage.getItem("token");
+
+    try {
+      if (token) {
+        await fetch("http://localhost:5000/user/logout", {
+          method: "POST",
+          headers: {
+            Authorization: `Bearer ${token}`,
+          },
+        });
+      }
+    } catch (error) {
+      console.error("Logout request failed:", error);
+      toast.error("Logout request failed");
+    } finally {
+      // Always clear local authentication, even if the API fails.
+      localStorage.removeItem("token");
+
+      toast.success("Logged out successfully.");
+      router.replace("/Login");
+    }
+  };
+
   return (
     <div className="min-h-screen bg-[#F6F1E9]">
       <Navbar />
@@ -224,20 +251,30 @@ const UserProfilePage: React.FC = () => {
                 </div>
               </div>
 
-              {!isEditing && (
+              <div className="flex flex-col sm:flex-row items-center sm:items-end  gap-5">
+                {!isEditing && (
+                  <button
+                    onClick={() => {
+                      setEditedUser({ ...user });
+                      setIsEditing(true);
+                      setError("");
+                      setSuccess("");
+                    }}
+                    className="flex items-center justify-center gap-2 px-5 py-3 bg-[#FFD93D] text-[#4F200D] rounded-xl font-semibold hover:bg-[#FFD93D]/80 transition cursor-pointer shadow-md"
+                  >
+                    <Pencil className="w-4 h-4" />
+                    Edit Profile
+                  </button>
+                )}
+
                 <button
-                  onClick={() => {
-                    setEditedUser({ ...user });
-                    setIsEditing(true);
-                    setError("");
-                    setSuccess("");
-                  }}
-                  className="flex items-center justify-center gap-2 px-5 py-3 bg-[#FFD93D] text-[#4F200D] rounded-xl font-semibold hover:bg-[#FFD93D]/80 transition shadow-md"
+                  onClick={handleLogout}
+                  className="flex items-center justify-center gap-2 px-5 py-3 bg-[#4F200D] text-white rounded-xl font-semibold hover:bg-[#4F200D]/90 transition shadow-md cursor-pointer"
                 >
-                  <Pencil className="w-4 h-4" />
-                  Edit Profile
+                  <LogOut className="w-4 h-4" />
+                  Logout
                 </button>
-              )}
+              </div>
             </div>
 
             {/* Feedback */}

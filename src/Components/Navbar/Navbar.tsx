@@ -181,7 +181,7 @@ export default function Navbar() {
             <div className="flex items-center gap-4 flex-shrink-0">
               {/* Favorites Button with count */}
               <button
-                className="relative p-2 transition-colors"
+                className="relative p-2 transition-colors cursor-pointer"
                 style={{ color: "#4F200D80" }}
                 onMouseEnter={(e) => (e.target.style.color = "#4F200D")}
                 onMouseLeave={(e) => (e.target.style.color = "#4F200D80")}

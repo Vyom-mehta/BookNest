@@ -261,7 +261,7 @@ function LoginPage() {
                 <button
                   type="button"
                   onClick={() => setShowPassword(!showPassword)}
-                  className="absolute inset-y-0 right-0 pr-3 flex items-center transition-colors"
+                  className="absolute inset-y-0 right-0 pr-3 flex items-center transition-colors cursor-pointer"
                   style={{ color: "#4F200D60" }}
                 >
                   {showPassword ? (
@@ -273,8 +273,8 @@ function LoginPage() {
               </div>
             </div>
 
-            <div className="flex items-center justify-between">
-              {/* <div className="flex items-center">
+            {/* <div className="flex items-center justify-between">
+              <div className="flex items-center">
                 <input
                   id="rememberMe"
                   name="rememberMe"
@@ -291,7 +291,7 @@ function LoginPage() {
                 >
                   Remember me
                 </label>
-              </div> */}
+              </div>
               <button
                 type="button"
                 className="text-sm font-medium transition-colors hover:opacity-80"
@@ -299,7 +299,7 @@ function LoginPage() {
               >
                 Forgot password?
               </button>
-            </div>
+            </div> */}
 
             <button
               type="submit"
