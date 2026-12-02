@@ -46,12 +46,12 @@ export default function BookGrid() {
     // Simulate loading delay for better UX
     await new Promise((resolve) => setTimeout(resolve, 1000));
 
-    if (showingAll) {
-      setDisplayedBooks([...displayedBooks]);
-    } else {
-      setDisplayedBooks([...displayedBooks, ...displayedBooks]);
-      setShowingAll(true);
-    }
+    // if (showingAll) {
+    //   setDisplayedBooks([...displayedBooks]);
+    // } else {
+    setDisplayedBooks([...displayedBooks, ...displayedBooks]);
+    setShowingAll(true);
+    // }
 
     setIsLoading(false);
   };
