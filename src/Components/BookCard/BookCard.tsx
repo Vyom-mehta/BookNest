@@ -201,7 +201,7 @@ export default function BookCard({
           <div className="absolute top-4 right-4 flex gap-2 opacity-0 group-hover:opacity-100 transition-all duration-300 transform translate-y-2 group-hover:translate-y-0">
             <button
               onClick={toggleFavorite}
-              className="p-2 backdrop-blur-sm rounded-xl border transition-all hover:scale-110"
+              className="p-2 backdrop-blur-sm rounded-xl border transition-all hover:scale-110 cursor-pointer"
               style={{
                 backgroundColor: "#F6F1E980",
                 borderColor: "#FFD93D40",

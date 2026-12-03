@@ -1,4 +1,3 @@
-
 "use client";
 
 import {
@@ -12,8 +11,21 @@ import {
   Instagram,
   Github,
 } from "lucide-react";
+import { useState } from "react";
+import toast from "react-hot-toast";
 
 export default function Footer() {
+  const [email, setEmail] = useState("");
+
+  const handleUpdateClick = () => {
+    if (!email.trim()) {
+      toast.error("Please enter your email address.");
+      return;
+    }
+
+    toast.success(`Thank you! We'll keep you updated at ${email}.`);
+  };
+
   return (
     <footer
       className="relative backdrop-blur-xl border-t mt-5"
@@ -318,6 +330,7 @@ export default function Footer() {
                     e.currentTarget.style.borderColor = "#FFD93D";
                     e.currentTarget.style.boxShadow = "0 0 0 2px #FFD93D40";
                   }}
+                  onChange={(e) => setEmail(e.target.value)}
                   onBlur={(e) => {
                     e.currentTarget.style.borderColor = "#FFD93D40";
                     e.currentTarget.style.boxShadow = "none";
@@ -326,6 +339,7 @@ export default function Footer() {
                 <button
                   className="px-4 py-2 rounded-lg hover:scale-105 transition-transform"
                   style={{ backgroundColor: "#FFD93D", color: "#4F200D" }}
+                  onClick={handleUpdateClick}
                 >
                   <Heart className="h-5 w-5" />
                 </button>

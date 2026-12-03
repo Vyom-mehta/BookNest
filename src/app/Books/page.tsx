@@ -140,7 +140,7 @@ const BookPage: React.FC = () => {
         <div className="flex items-center justify-between mb-8">
           <button
             onClick={() => setShowFilters(!showFilters)}
-            className="flex items-center gap-2 px-4 py-2 bg-[#4F200D]/10 backdrop-blur-md border border-[#4F200D]/20 rounded-xl text-[#4F200D] hover:bg-[#4F200D]/20 transition-all duration-300"
+            className="flex items-center gap-2 px-4 py-2 bg-[#4F200D]/10 backdrop-blur-md border border-[#4F200D]/20 rounded-xl text-[#4F200D] hover:bg-[#4F200D]/20 transition-all duration-300 cursor-pointer"
           >
             <Filter className="w-5 h-5" />
             <span>{showFilters ? "Hide" : "Show"} Filters</span>
@@ -149,7 +149,7 @@ const BookPage: React.FC = () => {
           {hasActiveFilters && (
             <button
               onClick={clearFilters}
-              className="flex items-center gap-2 px-4 py-2 bg-red-500/20 backdrop-blur-md border border-red-400/30 rounded-xl text-red-600 hover:bg-red-500/30 transition-all duration-300"
+              className="flex items-center gap-2 px-4 py-2 bg-red-500/20 backdrop-blur-md border border-red-400/30 rounded-xl text-red-600 hover:bg-red-500/30 transition-all duration-300 cursor-pointer"
             >
               <X className="w-4 h-4" />
               <span>Clear Filters</span>
@@ -170,10 +170,10 @@ const BookPage: React.FC = () => {
                 {categories.map((category) => (
                   <button
                     key={category}
-                    className={`px-6 py-3 rounded-xl font-medium transition-all duration-300 transform hover:scale-105 ${
+                    className={`px-6 py-3 rounded-xl font-medium transition-all duration-300  transform hover:scale-105 ${
                       selectedCategory === category
-                        ? "bg-[#FFD93D] text-[#4F200D] shadow-lg shadow-[#FFD93D]/25 border border-[#FFD93D]"
-                        : "bg-[#4F200D]/10 text-[#4F200D] hover:bg-[#4F200D]/20 border border-[#4F200D]/20"
+                        ? "bg-[#FFD93D] text-[#4F200D] shadow-lg shadow-[#FFD93D]/25 border border-[#FFD93D] pointer-events-none"
+                        : "bg-[#4F200D]/10 text-[#4F200D] hover:bg-[#4F200D]/20 border border-[#4F200D]/20  cursor-pointer"
                     }`}
                     onClick={() => handleCategoryChange(category)}
                   >
@@ -231,7 +231,7 @@ const BookPage: React.FC = () => {
               </p>
               <button
                 onClick={clearFilters}
-                className="px-6 py-3 bg-[#FFD93D] text-[#4F200D] rounded-xl font-semibold hover:bg-[#FFD93D]/80 transition-all duration-300 transform hover:scale-105 border border-[#FFD93D]"
+                className="px-6 py-3 bg-[#FFD93D] text-[#4F200D] rounded-xl font-semibold hover:bg-[#FFD93D]/80 transition-all duration-300 transform hover:scale-105 border border-[#FFD93D] cursor-pointer"
               >
                 Clear All Filters
               </button>

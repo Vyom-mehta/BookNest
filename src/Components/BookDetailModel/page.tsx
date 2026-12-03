@@ -251,7 +251,7 @@ export default function BookModal({ isOpen, onClose, book }: BookModalProps) {
                 <div className="absolute bottom-4 right-4">
                   <button
                     onClick={toggleFavorite}
-                    className="p-3 backdrop-blur-sm rounded-xl border transition-all hover:scale-110"
+                    className="p-3 backdrop-blur-sm rounded-xl border transition-all hover:scale-110 cursor-pointer"
                     style={{
                       backgroundColor: "#F6F1E990",
                       borderColor: "#FFD93D60",
